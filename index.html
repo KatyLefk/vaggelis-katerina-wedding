@@ -1091,6 +1091,59 @@ footer strong {
 
 }
 
+/* =========================================================
+   ΣΠΙΤΙΑ (μικρές κάρτες)
+========================================================= */
+
+.location-sub {
+  margin-top: 70px;
+}
+
+.location-sub-title {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 32px;
+  color: var(--gold);
+}
+
+.location-sub-text {
+  color: var(--gray);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.location-grid-small {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: 30px auto 0;
+}
+
+.location-small {
+  padding: 30px 20px;
+  border: 1px solid var(--line);
+}
+
+.location-small h3 {
+  font-size: 28px;
+}
+
+.location-small p {
+  margin: 10px 0 20px;
+}
+
+.location-small .btn {
+  padding: 10px 18px;
+}
+
+@media(max-width:700px) {
+  .location-grid-small {
+    grid-template-columns: 1fr;
+  }
+}
+
+  /* τέλος σπίτια μικρές κάρτες */
 
 /* =========================================================
    MOBILE
@@ -1560,7 +1613,7 @@ footer strong {
 
         <h3>
           Ιερός Μητροπολιτικός Ναός
-          Αγίου Αχιλλίου ⛪
+          Αγίου Αχιλλίου
         </h3>
 
         <p>
@@ -1583,11 +1636,11 @@ footer strong {
       <div class="location">
 
         <h3>
-          Κτήμα Έλενα 🥂
+          Κτήμα Έλενα
         </h3>
 
         <p>
-          Ώρα: 20:00 
+          Ώρα: 20:00
         </p>
 
         <a
@@ -1601,49 +1654,64 @@ footer strong {
 
       </div>
 
-      <!-- ΣΠΙΤΙ ΝΥΦΗΣ -->
+    </div>
 
-      <div class="location">
 
-        <h3>
-          Το Σπίτι της Νύφης 👰
-        </h3>
+    <!-- ΣΠΙΤΙΑ -->
 
-        <p>
-          Ώρα: 15:00
-        </p>
+    <div class="location-sub">
 
-        <a
-          class="btn"
-          href="https://maps.app.goo.gl/ngTkbkFHi1L3rUv36"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          📍 Google Maps
-        </a>
-
+      <div class="location-sub-title">
+        Για τους δικούς μας ανθρώπους
       </div>
 
-      <!-- ΣΠΙΤΙ ΓΑΜΠΡΟΥ -->
+      <p class="location-sub-text">
+        Η προετοιμασία μας, για όσους θέλετε να είστε δίπλα μας από νωρίς
+      </p>
 
-      <div class="location">
+      <div class="location-grid-small">
 
-        <h3>
-          Το Σπίτι Του Γαμπρού 🤵
-        </h3>
+        <div class="location location-small">
 
-        <p>
-          Ώρα: 15:00
-        </p>
+          <h3>
+            Το Σπίτι της Νύφης
+          </h3>
 
-        <a
-          class="btn"
-          href="https://maps.app.goo.gl/WjBqs13wZmuXTjCHA"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          📍 Google Maps
-        </a>
+          <p>
+            Ώρα: 15:00
+          </p>
+
+          <a
+            class="btn"
+            href="https://maps.app.goo.gl/ngTkbkFHi1L3rUv36"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            📍 Google Maps
+          </a>
+
+        </div>
+
+        <div class="location location-small">
+
+          <h3>
+            Το Σπίτι του Γαμπρού
+          </h3>
+
+          <p>
+            Ώρα: 15:00
+          </p>
+
+          <a
+            class="btn"
+            href="https://maps.app.goo.gl/WjBqs13wZmuXTjCHA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            📍 Google Maps
+          </a>
+
+        </div>
 
       </div>
 
@@ -1652,6 +1720,7 @@ footer strong {
   </div>
 
 </section>
+
 
 
 
